@@ -1,0 +1,76 @@
+/* Remove default body margins */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Center everything */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+h1 {
+  text-align: center;
+  color: white;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Toggle switch container */
+.toggle-container {
+  width: 120px;
+  height: 60px;
+  background-color: #ccc;
+  border-radius: 30px;
+  cursor: pointer;
+  position: relative;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  margin: 0 auto;
+}
+
+/* When toggle is ON */
+.toggle-container:has(.toggle-on) {
+  background-color: #4caf50;
+}
+
+/* The circle that moves */
+.toggle-circle {
+  width: 50px;
+  height: 50px;
+  background-color: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 5px;
+  transition: transform 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+/* Circle position when OFF */
+.toggle-off {
+  transform: translateX(5px);
+}
+
+/* Circle position when ON */
+.toggle-on {
+  transform: translateX(65px);
+}
+
+/* Hover effect */
+.toggle-container:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+  transition: all 0.2s ease-out;
+}
+
+/* Active (clicking) effect */
+.toggle-container:active {
+  transform: scale(0.98);
+}
